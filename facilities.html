@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        .head{
+        font-size:50px;
+        text-transform:uppercase;
+        letter-spacing:5px;
+        background-image:linear-gradient(orange,violet);
+        color:transparent;
+        background-clip:text;
+        text-align:center;
+        position: relative;
+        top: -120px;
+        margin-top: 100px;
+      }
+      .logo{
+            height: 150px;
+            width: 230px;
+            position: relative;
+            left: 30px;
+        }
+       
+    .myimages1 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      width: 1200px;
+      border-radius: 20px;
+      margin: 20px auto;
+      padding: 20px;
+      
+    }
+    
+       .card {
+      background-color:#2D3250;
+      color:white;
+      border-radius: 10px;
+      padding: 10px;
+      text-align:left;
+      position: relative;
+      top: -120px;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      object-fit:cover;
+    } 
+    body{
+      background-image:url('https://tse3.mm.bing.net/th/id/OIP.ezzW2rBDj-0mPT-co2c5CQHaEK?pid=Api&h=220&P=0');
+      background-size:cover;
+      backgroung-repeat:no-repeat;
+    }
+    .food{font-size:40px;
+    background-image:linear-gradient(orange,violet);
+        color:transparent;
+        background-clip:text;
+        font-size:30px;
+     
+    }
+        .park{font-size:40px;
+    background-image:linear-gradient(orange,violet);
+        color:transparent;
+        background-clip:text;
+      font-size:30px;}
+        .mall{font-size:40px;
+    background-image:linear-gradient(orange,violet);
+        color:transparent;
+        background-clip:text;
+      font-size:30px;}
+         .aid{font-size:40px;
+    background-image:linear-gradient(orange,violet);
+        color:transparent;
+        background-clip:text;
+      font-size:30px;}
+         .rooms{font-size:40px;
+    background-image:linear-gradient(orange,violet);
+        color:transparent;
+        background-clip:text;
+      font-size:30px;}
+         .photo{font-size:40px;
+    background-image:linear-gradient(orange,violet);
+        color:transparent;
+        background-clip:text;
+      font-size:30px;}
+
+      .nav-world{
+            position: sticky;
+            top: 0px;
+            z-index: 7;
+            padding: 2px;
+            height: 150px;
+        }
+        .logo{
+            height: 150px;
+            width: 230px;
+        }
+        .myli{
+            display: inline;
+            margin-left: 30px;
+            .myanchor{
+                text-decoration: none;
+                color: white;
+                font-size:27px;
+                font-weight: 900;
+                text-shadow: 3px 3px 5px black;
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myul{
+            margin-left: 220px;
+            margin-top: -95px;
+        }
+        /*Rides-setion*/
+        .rides-ul{
+            display: none;
+            position: absolute;
+            z-index: 50;
+            margin-left: 315px;
+        }
+        .rides-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .rides-anchor{
+                text-decoration: none;
+                color: white;
+                text-shadow: 3px 3px 5px black;
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myanchor:hover , .rides-anchor:hover{
+            color: crimson;
+        }
+        .rides:hover .rides-ul{
+            display: block;
+        }
+        /*Facilities section*/
+        .faci-ul{
+            display: none;
+            position: absolute;
+            z-index: 30;
+            margin-left: 480px;
+        }
+        .faci-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .faci-anchor{
+                text-decoration: none;
+                color: white;
+                text-shadow: 3px 3px 5px black;
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .faci-anchor:hover{
+            color: crimson;
+        }
+        .faci:hover .faci-ul{
+            display: block;
+        }
+        /*Events section*/
+        .event-ul{
+            display: none;
+            position: absolute;
+            z-index: 25;
+            margin-left: 680px;
+        }
+        .event-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .event-anchor{
+                text-decoration: none;
+                color: white;
+                text-shadow: 3px 3px 5px black;
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .event-anchor:hover{
+            color: crimson;
+        }
+        .event:hover .event-ul{
+            display: block;
+        }
+
+        .imgBg{
+            width: 100%;
+            max-width: 400px;
+            overflow: hidden;
+        }
+        .forimage{
+            width: 100%;
+            object-fit: cover;
+            transition: 1s;
+        }
+        .forimage:hover{
+            transform: scale(1.1);
+        }
+        
+    </style>
+</head>
+<body>
+  
+  <nav class="nav-world">
+            <img src="BG.png" alt="" class="logo">
+            <ul class="myul">
+                <li class="myli"><a href="Adventureland.html" class="myanchor"><i class="fa-solid fa-house"></i>Home</a></li>
+                <li class="myli"><a href="About.html" class="myanchor"><i class="fa-solid fa-circle-info"></i>About</a></li>
+
+                <li class="myli rides">
+                    <a href="rides.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Rides</a>
+                    <ul class="rides-ul">
+                        <li class="rides-li"><a href="" class="rides-anchor">Water Ridees</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Kids Rides</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Land Rides</a></li>
+                    </ul>
+                </li>    
+
+                <li class="myli faci">
+                    <a href="facilities.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Facilities</a>
+                    <ul class="faci-ul">
+                        <li class="faci-li"><a href="" class="faci-anchor">Food courts and restaurants</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Parking Area</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Shopping Malls</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Photography section</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">First Aid</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Locker Rooms</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli event">
+                    <a href="event.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Events</a>
+                    <ul class="event-ul">
+                        <li class="event-li"><a href="" class="event-anchor">Summer Fest</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">DJ Night</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">Family Carnival</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli"><a href="contact.html" class="myanchor"><i class="fa-solid fa-phone"></i>Contact us</a></li>
+            </ul>
+        </nav>
+
+  <h1 class="head">FACILITIES</h1>
+  <div class="myimages1">
+     
+   <div class="card">
+   <label class="food">Food courts and restaurants</label><br><br>
+            <div class="imgBg">
+                          <img src="https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg?cs=srgb&dl=pexels-pixabay-260922.jpg&fm=jpg" alt="Restraunt" class="forimage">
+
+            </div>
+          <p><strong><b>Food courts and restaurants:</b></strong><br>
+            The food courts and restaurants offer a relaxing place to enjoy delicious meals after exciting rides. Visitors can choose from a variety of cuisines, snacks, beverages, and desserts in a comfortable and family-friendly environment. The lively atmosphere and tasty food make dining an enjoyable part of the park experience. </p>
+        </div>
+        <div class="card">
+          <label class="park">Parking Area</label><br><br>
+          <div class="imgBg">
+                          <img src="https://cdn.pixabay.com/photo/2024/06/07/07/47/car-8814158_1280.jpg" alt="Car parking" class="forimage">
+
+            </div>
+          <p><strong>Parking area:</strong><br>
+            The spacious parking area provides a convenient and hassle-free experience for visitors. With organized parking spaces and easy access to the park entrance, guests can park their vehicles safely and start their adventure without any stress. The well-maintained parking facility ensures comfort and security throughout the visit. </p>
+        </div>
+        <div class="card">
+          <label class="mall">Shopping Malls</label><br><br>
+          <div class="imgBg">
+                          <img src="https://www.holidify.com/images/cmsuploads/compressed/In_Orbit_Mall_20190520185653.jpg" alt="Shopping" class="forimage">
+
+            </div>
+          <p><strong>shopping malls:</strong><br>
+            The shopping mall offers a fun and convenient shopping experience for visitors of all ages. Guests can explore a wide range of stores featuring clothing, accessories, toys, souvenirs, and other exciting products. The modern and spacious environment makes shopping comfortable and enjoyable. Visitors can take a break from rides, purchase memorable gifts, and enjoy quality time with family and friends. The vibrant atmosphere and variety of shopping options add extra excitement to the overall park experience. </p>
+        </div>
+        <div class="card">
+          <label class="photo">Photography section</label><br><br>
+          <div class="imgBg">
+                          <img src="https://www.savaari.com/blog/wp-content/uploads/2023/05/wonderla-bangalore-1.webp" alt="photography" class="forimage">
+
+            </div>
+          <p><strong>Photography spot:</strong><br>
+            The photography spots provide the perfect setting for capturing unforgettable memories. Beautiful gardens, colorful attractions, fountains, and thrilling rides create stunning backgrounds for photos. Visitors can take selfies with family and friends, capture exciting moments, and preserve memories of their adventure. These scenic locations add charm and excitement to the park, making every photograph special and memorable.</p>
+        </div>
+        <div class="card">
+          <label class="aid">First Aid</label><br><br>
+          <div class="imgBg">
+                          <img src="https://tse1.mm.bing.net/th/id/OIP.C-ZdHVJDybhF6V4tIdz33AHaDn?pid=Api&h=220&P=0" alt="First Aid" class="forimage">
+
+            </div>
+          <p><strong>First aid:</strong> <br>
+            First Aid Center – Experience
+The First Aid Center ensures the safety and well-being of all visitors throughout their park experience. Trained medical staff are available to provide immediate assistance for minor injuries, health concerns, or emergencies. The facility is well-equipped and easily accessible, giving guests peace of mind while enjoying the attractions. Quick and professional care helps visitors feel safe and comfortable during their visit. </p>
+        </div>
+        <div class="card">
+          <label class="rooms">Locker Rooms</label><br><br>
+          <div class="imgBg">
+                          <img src="https://tse1.mm.bing.net/th/id/OIP.nvRZ8zIbdYdxvfwJ3j_tRAHaDa?pid=Api&h=220&P=0" alt="locker rooms" class="forimage">
+
+            </div>
+          <p><strong>Locker Rooms:</strong><br>
+            The locker rooms provide a safe and convenient place for visitors to store their belongings while enjoying the park. Guests can securely keep bags, valuables, extra clothes, and other personal items in spacious lockers. This facility allows visitors to enjoy rides and attractions comfortably without worrying about carrying their belongings. The locker rooms are well-maintained, easily accessible, and designed to enhance the overall visitor experience. </p>
+        </div>
+
+        </div>
+</body>
+</html>

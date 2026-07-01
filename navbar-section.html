@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .nav-world{
+            position: sticky;
+            top: 0px;
+            z-index: 7;
+            padding: 2px;
+            height: 150px;
+        }
+        .logo{
+            height: 150px;
+            width: 230px;
+        }
+        .myli{
+            display: inline;
+            margin-left: 30px;
+            .myanchor{
+                text-decoration: none;
+                color: black;
+                font-size:27px;
+                font-weight: 900;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myul{
+            margin-left: 220px;
+            margin-top: -95px;
+        }
+        /*Rides-setion*/
+        .rides-ul{
+            display: none;
+            position: absolute;
+            z-index: 50;
+            margin-left: 315px;
+        }
+        .rides-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .rides-anchor{
+                text-decoration: none;
+                color: white;
+                text-shadow: 3px 3px 5px black;
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myanchor:hover , .rides-anchor:hover{
+            color: crimson;
+        }
+        .rides:hover .rides-ul{
+            display: block;
+        }
+        /*Facilities section*/
+        .faci-ul{
+            display: none;
+            position: absolute;
+            z-index: 30;
+            margin-left: 480px;
+        }
+        .faci-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .faci-anchor{
+                text-decoration: none;
+                color: white;
+                text-shadow: 3px 3px 5px black;
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .faci-anchor:hover{
+            color: crimson;
+        }
+        .faci:hover .faci-ul{
+            display: block;
+        }
+        /*Events section*/
+        .event-ul{
+            display: none;
+            position: absolute;
+            z-index: 25;
+            margin-left: 680px;
+        }
+        .event-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .event-anchor{
+                text-decoration: none;
+                color: white;
+                text-shadow: 3px 3px 5px black;
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .event-anchor:hover{
+            color: crimson;
+        }
+        .event:hover .event-ul{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    
+    <nav class="nav-world">
+            <img src="BG.png" alt="" class="logo">
+            <ul class="myul">
+                <li class="myli"><a href="" class="myanchor"><i class="fa-solid fa-house"></i>Home</a></li>
+                <li class="myli"><a href="About.html" class="myanchor"><i class="fa-solid fa-circle-info"></i>About</a></li>
+
+                <li class="myli rides">
+                    <a href="" class="myanchor"><i class="fa-solid fa-angle-down"></i>Rides</a>
+                    <ul class="rides-ul">
+                        <li class="rides-li"><a href="" class="rides-anchor">Water Ridees</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Kids Rides</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Land Rides</a></li>
+                    </ul>
+                </li>    
+
+                <li class="myli faci">
+                    <a href="" class="myanchor"><i class="fa-solid fa-angle-down"></i>Facilities</a>
+                    <ul class="faci-ul">
+                        <li class="faci-li"><a href="" class="faci-anchor">Food courts and restaurants</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Parking Area</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Shopping Malls</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Photography section</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">First Aid</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Locker Rooms</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli event">
+                    <a href="" class="myanchor"><i class="fa-solid fa-angle-down"></i>Events</a>
+                    <ul class="event-ul">
+                        <li class="event-li"><a href="" class="event-anchor">Summer Fest</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">DJ Night</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">Family Carnival</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli"><a href="" class="myanchor"><i class="fa-solid fa-phone"></i>Contact us</a></li>
+            </ul>
+        </nav>
+
+</body>
+</html>

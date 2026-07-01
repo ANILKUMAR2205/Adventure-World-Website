@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- Correct Font Awesome link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    li {
+      list-style-type: none;
+    }
+    a {
+      text-decoration: none;
+      
+      color: black;
+      
+        background-image:linear-gradient(#CB2957,#24B1B1);
+        color:transparent;
+        background-clip:text;
+        
+    }
+    .rides-menu a{
+    margin-left:40px;
+    letter-spacing:5px;
+    
+}
+    .rides-menu{
+    display:flex;
+    gap:20px;
+    margin-left:200px;
+    font-size:25px;
+}
+    nav{
+    position:sticky;
+    top:0;
+}
+
+    .myimages1 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      width: 1200px;
+      border-radius: 20px;
+      margin: 20px auto;
+      background-color: #8ACBD0;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .allrides {
+      width: 1200px;
+      height: 600px;
+      position: relative;
+      overflow: hidden;
+      margin: 20px auto;
+    }
+
+    .allrides img {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      opacity: 0;
+      animation: slideshow 20s infinite;
+    }
+
+    .allrides img:nth-child(1) { animation-delay: 0s; }
+    .allrides img:nth-child(2) { animation-delay: 2s; }
+    .allrides img:nth-child(3) { animation-delay: 4s; }
+    .allrides img:nth-child(4) { animation-delay: 6s; }
+    .allrides img:nth-child(5) { animation-delay: 8s; }
+    .allrides img:nth-child(6) { animation-delay: 10s; }
+    .allrides img:nth-child(7) { animation-delay: 12s; }
+    .allrides img:nth-child(8) { animation-delay: 14s; }
+    .allrides img:nth-child(9) { animation-delay: 16s; }
+    .allrides img:nth-child(10) { animation-delay: 18s; }
+
+    @keyframes slideshow {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      15% { opacity: 1; }
+      20% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .img{
+        height:100px;
+        width:150px;
+        margin-top:20px;
+    }
+    .myimages2{
+        display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      width: 1200px;
+      border-radius: 20px;
+      margin: 20px auto;
+      background-color:#D6336C;
+      padding: 20px;
+      }
+      .myimages3{
+        display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      width: 1200px;
+      border-radius: 20px;
+      margin: 20px auto;
+      background-color:#F39EB6;
+      padding: 20px;
+      }
+      .head{
+        font-size:50px;
+        text-transform:uppercase;
+        letter-spacing:5px;
+        background-image:linear-gradient(orange,violet);
+        color:transparent;
+        background-clip:text;
+        text-align:center;
+      }
+      .head2{
+        font-size:50px;
+        text-transform:uppercase;
+        letter-spacing:5px;
+        background-image:linear-gradient(#9FA1FF,#B5BAFF);
+        color:transparent;
+        background-clip:text;
+        text-align:center;
+      }
+      .head3{
+        font-size:50px;
+        text-transform:uppercase;
+        letter-spacing:5px;
+        background-image:linear-gradient(#007979,#24B1B1);
+        color:transparent;
+        background-clip:text;
+        text-align:center;
+      }
+      .para{text-align:center;
+        font-size:50px;
+        text-transform:uppercase;
+        letter-spacing:5px;
+        background-image:linear-gradient(#9FA1FF,#B5BAFF,#AEE2FF);
+        color:transparent;
+        background-clip:text;
+        text-align:center;
+    }
+    .nav-world{
+            position: sticky;
+            top: 0px;
+            z-index: 7;
+            padding: 2px;
+            height: 150px;
+            margin-bottom:20px;
+        }
+        .logo{
+            height: 150px;
+            width: 230px;
+        }
+        .myli{
+            display: inline;
+            margin-left: 30px;
+            .myanchor{
+                text-decoration: none;
+                color: black;
+                font-size:27px;
+                font-weight: 900;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myul{
+    margin-left:220px;
+    margin-top:-80px;
+}
+        /*Rides-setion*/
+        .rides-ul{
+            display: none;
+            position: absolute;
+            z-index: 50;
+            margin-left: 305px;
+        }
+        .rides-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .rides-anchor{
+                text-decoration: none;
+                color: black;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myanchor:hover , .rides-anchor:hover{
+            color: crimson;
+        }
+        .rides:hover .rides-ul{
+            display: block;
+        }
+        /*Facilities section*/
+        .faci-ul{
+            display: none;
+            position: absolute;
+            z-index: 30;
+            margin-left: 450px;
+        }
+        .faci-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .faci-anchor{
+                text-decoration: none;
+                color: black;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .faci-anchor:hover{
+            color: crimson;
+        }
+        .faci:hover .faci-ul{
+            display: block;
+        }
+        /*Events section*/
+        .event-ul{
+            display: none;
+            position: absolute;
+            z-index: 25;
+            margin-left: 650px;
+        }
+        .event-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .event-anchor{
+                text-decoration: none;
+                color: black;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .event-anchor:hover{
+            color: crimson;
+        }
+        .event:hover .event-ul{
+            display: block;
+        }
+
+        .imgBg{
+            width: 100%;
+            max-width: 400px;
+            overflow: hidden;
+        }
+        .forimage{
+            width: 100%;
+            object-fit: cover;
+            transition: 1s;
+        }
+        .forimage:hover{
+            transform: scale(1.1);
+        }
+
+
+  </style>
+</head>
+<body>
+  <nav class="nav-world">
+            <img src="BG.png" alt="" class="logo">
+            <ul class="myul">
+                <li class="myli"><a href="Adventureland.html" class="myanchor"><i class="fa-solid fa-house"></i>Home</a></li>
+                <li class="myli"><a href="About.html" class="myanchor"><i class="fa-solid fa-circle-info"></i>About</a></li>
+
+                <li class="myli rides">
+                    <a href="rides.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Rides</a>
+                    <ul class="rides-ul">
+                        <li class="rides-li"><a href="" class="rides-anchor">Water Ridees</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Kids Rides</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Land Rides</a></li>
+                    </ul>
+                </li>    
+
+                <li class="myli faci">
+                    <a href="facilities.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Facilities</a>
+                    <ul class="faci-ul">
+                        <li class="faci-li"><a href="" class="faci-anchor">Food courts and restaurants</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Parking Area</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Shopping Malls</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Photography section</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">First Aid</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Locker Rooms</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli event">
+                    <a href="event.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Events</a>
+                    <ul class="event-ul">
+                        <li class="event-li"><a href="" class="event-anchor">Summer Fest</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">DJ Night</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">Family Carnival</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli"><a href="contact.html" class="myanchor"><i class="fa-solid fa-phone"></i>Contact us</a></li>
+            </ul>
+        </nav>
+
+  
+
+  <header>
+    
+    <nav>
+        
+      <ul class="rides-menu">
+        <li><a href="#allrides"><i class="fa-solid fa-dharmachakra"></i> All</a></li>
+        <li><a href="#waterrides"><i class="fa-solid fa-water"></i> Water rides</a></li>
+        <li><a href="#kidsrides"><i class="fa-solid fa-child"></i> Kids rides</a></li>
+        <li><a href="#landrides"><i class="fa-solid fa-mountain"></i> Land rides</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Slideshow Section -->
+    <section id="allrides">
+      <div class="allrides">
+        <img src="https://d22pimhl2qmbj7.cloudfront.net/public/Wonderla_Theme_Park_Best_Rides_Ticket_Prices_and_Tips_for_an_Unforgettable_Visit_cdbec9f858.jpg?w=1920&q=75" alt="Wonderla Ride">
+        <img src="https://farm8.staticflickr.com/7113/7638742208_52e8a878bc_b.jpg?w=650" alt="Theme Park Ride">
+        <img src="https://www.explorebees.com/uploads/wonderla%20bangalore%20(2).jpg" alt="Wonderla Bangalore">
+        <img src="https://www.bookmyvoucher.com/media/uploads/Wonderla_Water_Park_1_cTvi8UO.jpg" alt="Water Park">
+        <img src="https://wallpapercave.com/wp/wp7468961.jpg" alt="Roller Coaster">
+        <img src="https://yometro.com/images/places/wonderla.jpg" alt="Wonderla Metro">
+        <img src="https://static1.thetravelimages.com/wordpress/wp-content/uploads/2024/08/indiana-state-fair.jpg" alt="Indiana State Fair">
+        <img src="https://cdn.pixabay.com/photo/2022/07/03/12/11/theme-park-ride-7299039_1280.jpg" alt="Theme Park Ride">
+        <img src="https://thumbs.dreamstime.com/b/toronto-canada-august-view-night-giant-ferris-wheel-rides-cne-canadian-national-exhibition-view-night-332473425.jpg" alt="Ferris Wheel">
+        <img src="https://i.ytimg.com/vi/kmEQ_euh0fE/maxresdefault.jpg" alt="Ride Video">
+      </div>
+    </section>
+    <!------------caption----------------->
+    <p class="para"> <strong>Brave the dizzying heights of recoil or splashing around the wave pool</strong></p>
+
+    <!-- Grid Section -->
+    <section id="waterrides">
+        <h1 CLASS="head">WATER RIDES</h1>
+      <div class="myimages1">
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse3.mm.bing.net/th/id/OIP.rkN5-Bp1qgVPt29XibaSTgHaFj?pid=Api&h=220&P=0" alt="Twister Slide" class="forimage">
+
+            </div>
+          <p><strong>Twister Slide:</strong> Exciting journey through sharp curves and fast turns, ending with a refreshing splash.</p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse3.mm.bing.net/th/id/OIP.B4ryRqn0qnhFXE6Nz4GaAgHaE0?pid=Api&h=220&P=0" alt="Rainbow Racer" class="forimage">
+
+            </div>
+          <p><strong>Rainbow Racer:</strong> Multiple riders race side by side on colorful lanes, ending with a splash.</p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse1.mm.bing.net/th/id/OIP.PNX0nVN95Io_-8QE1YL-3gHaEK?pid=Api&h=220&P=0" alt="Kids Water Castle" class="forimage">
+
+            </div>
+          <p><strong>Kids Water Castle:</strong> Fun slides, fountains, and splash areas designed for children.</p>
+        </div>
+
+        
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse2.mm.bing.net/th/id/OIP.q4turqH1R3lqp8fvnHPlSgHaEK?pid=Api&h=220&P=0" alt="Wave Racer" class="forimage">
+
+            </div>
+          <p><strong>Wave Racer:</strong> Sudden drops and fast movements create an unforgettable thrill.</p>
+        </div>
+
+        
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse1.mm.bing.net/th/id/OIP.S_55ZpmAOGKqlJstFoaK_wHaE8?pid=Api&h=220&P=0" alt="Family Raft Ride" class="forimage">
+
+            </div>
+          <p><strong>Family Raft Ride:</strong> Group fun with twists and turns in a large raft.</p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse2.mm.bing.net/th/id/OIP.I3Zc-Ro3RzvZmhySk-eLlgHaDm?pid=Api&h=220&P=0" alt="Aqua Adventure Slide" class="forimage">
+
+            </div>
+          <p><strong>Aqua Adventure Slide:</strong> Exciting water slide with splashes and curves.</p>
+        </div>
+        
+      </div>
+    </section>
+    <!------------------third setion KIDs RIDES--------------------------------------------------------------------->
+    <section id="kidsrides">
+        <h1 CLASS="head2">KIDS RIDES</h1>
+      <div class="myimages2">
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse3.mm.bing.net/th/id/OIP.AKU4xLO5a8wMwY2z6m8N9AHaFj?pid=Api&h=220&P=0" alt="Twister Slide" class="forimage">
+
+            </div>
+          <p><strong>Sky Drop Tower:</strong> Feel your heart race as the ride lifts you high into the sky before dropping suddenly at high speed.<br>
+    Perfect for thrill-seekers who love excitement, screams, and breathtaking views from above.</p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse2.mm.bing.net/th/id/OIP.Ev37EHaWqg4kYKWX5wEGYAHaFj?pid=Api&h=220&P=0" alt="Rainbow Racer" class="forimage">
+
+            </div>
+          <p><strong>Giant Swing:</strong>Swing back and forth through the air while spinning, creating a thrilling sensation of flying.Riders enjoy the combination of speed, height, and weightlessness. </p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://www.theweek.in/content/dam/week/week/news/biz-tech/images/2025/12/1/wonderla-water-park.jpg" alt="Kids Water Castle" class="forimage">
+
+            </div>
+          <p><strong>Dino Spin Adventure:</strong> A dinosaur-themed spinning ride that rotates and twists in multiple directions.he colorful theme and exciting movements make it a favorite among families and adventure lovers.</p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://api.bookyourown.net/storage/misc/7imidRapboe0scYDW2q66BMrPAl26ZrJrfgyJL9J.jpg" alt="Tube Splash Ride" class="forimage">
+
+            </div>
+          <p><strong>Thunder Roller Coaster:</strong>Speed through sharp turns, steep drops, and exciting loops on a high-speed coaster.Delivers nonstop adrenaline and unforgettable moments for roller coaster enthusiasts. </p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse3.mm.bing.net/th/id/OIP.qcxxCiC3bM_8xfwy8LvwSAHaFj?pid=Api&h=220&P=0" alt="Wave Racer" class="forimage">
+
+            </div>
+          <p><strong>Flying Dragon Ride:</strong>oar through the air in a themed vehicle while experiencing spins and gentle drops.Combines fun, excitement, and beautiful views of the park. </p>
+        </div>
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse2.mm.bing.net/th/id/OIP.EZldEES0c-vtKB-30th2_AHaHa?pid=Api&h=220&P=0" class="forimage">
+
+            </div>
+          <p><strong>Sky Twister:</strong>Riders are lifted high and rotated rapidly, creating a thrilling spinning adventure.The combination of height and spinning action provides excitement and laughter for everyone. </p>
+        </div>
+      </div>
+    </section>
+    <!-------------------------land rides----------------------->
+    <section id="landrides">
+        <h1 CLASS="head3">LAND RIDES</h1>
+      <div class="myimages3">
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://tse4.mm.bing.net/th/id/OIP.EoRHaRl0LC4AYqTlzhonogHaEK?pid=Api&h=220&P=0" alt="Twister Slide" class="forimage">
+
+            </div>
+          <p><strong>Sky Drop Tower:</strong> Feel your heart race as the ride lifts you high into the sky before dropping suddenly at high speed.<br>
+    Perfect for thrill-seekers who love excitement, screams, and breathtaking views from above.</p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://th-i.thgim.com/public/incoming/ahai2a/article70344935.ece/alternates/FREE_1200/Wonderla%20Chennai%20%201.jpg" alt="Rainbow Racer" class="forimage">
+
+            </div>
+          <p><strong>Giant Swing:</strong>Swing back and forth through the air while spinning, creating a thrilling sensation of flying.Riders enjoy the combination of speed, height, and weightlessness. </p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://www.holidify.com/images/cmsuploads/compressed/twccvrvb_20220523165223.jpeg" alt="Kids Water Castle" class="forimage">
+
+            </div>
+          <p><strong>Dino Spin Adventure:</strong> A dinosaur-themed spinning ride that rotates and twists in multiple directions.he colorful theme and exciting movements make it a favorite among families and adventure lovers.</p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://in.bmscdn.com/nmcms/media-base-wonderla-amusement-park-bangalore-2019-2-19-t-20-11-25.jpeg" alt="Tube Splash Ride" class="forimage">
+
+            </div>
+          <p><strong>Thunder Roller Coaster:</strong>Speed through sharp turns, steep drops, and exciting loops on a high-speed coaster.Delivers nonstop adrenaline and unforgettable moments for roller coaster enthusiasts. </p>
+        </div>
+
+        <div class="card">
+          <div class="imgBg">
+                      <img src="https://res.klook.com/images/fl_lossy.progressive,q_65/c_fill,w_1295,h_971/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/yggjkvwmwvwf1qawam4t/WonderlaAmusementParkTicketinKochi.jpg" alt="Wave Racer" class="forimage">
+            </div>
+    
+          <p><strong>Flying Dragon Ride:</strong>oar through the air in a themed vehicle while experiencing spins and gentle drops.Combines fun, excitement, and beautiful views of the park. </p>
+        </div>
+        <div class="card">
+          <div class="imgBg">
+                          <img src="https://images.timesnownews.com/photo/msid-117522024/117522024.jpg" alt="Aqua Adventure Slide" class="forimage">
+
+            </div>
+          <p><strong>Sky Twister:</strong>Riders are lifted high and rotated rapidly, creating a thrilling spinning adventure.The combination of height and spinning action provides excitement and laughter for everyone. </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

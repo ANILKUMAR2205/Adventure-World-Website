@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        .nav-world{
+            position: sticky;
+            top: 0px;
+            z-index: 7;
+            padding: 2px;
+            height: 150px;
+        }
+        .logo{
+            height: 150px;
+            width: 230px;
+        }
+        .myli{
+            display: inline;
+            margin-left: 30px;
+            .myanchor{
+                text-decoration: none;
+                color: black;
+                font-size:27px;
+                font-weight: 900;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myul{
+            margin-left: 220px;
+            margin-top: -95px;
+        }
+        /*Rides-setion*/
+        .rides-ul{
+            display: none;
+            position: absolute;
+            z-index: 50;
+            margin-left: 315px;
+        }
+        .rides-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .rides-anchor{
+                text-decoration: none;
+                color: black;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myanchor:hover , .rides-anchor:hover{
+            color: crimson;
+        }
+        .rides:hover .rides-ul{
+            display: block;
+        }
+        /*Facilities section*/
+        .faci-ul{
+            display: none;
+            position: absolute;
+            z-index: 30;
+            margin-left: 480px;
+        }
+        .faci-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .faci-anchor{
+                text-decoration: none;
+                color: black;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .faci-anchor:hover{
+            color: crimson;
+        }
+        .faci:hover .faci-ul{
+            display: block;
+        }
+        /*Events section*/
+        .event-ul{
+            display: none;
+            position: absolute;
+            z-index: 25;
+            margin-left: 680px;
+        }
+        .event-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .event-anchor{
+                text-decoration: none;
+                color: black;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .event-anchor:hover{
+            color: crimson;
+        }
+        .event:hover .event-ul{
+            display: block;
+        }
+        /*Conatct section*/
+        .main-head{
+            text-align: center;
+            
+            padding-top: 40px ;
+            background-color: rgb(227, 153, 15);
+            height: 100px;
+            .contact-us{
+                font-size: 40px;
+                position: relative;
+                top: -28px;
+                font-weight: bold;
+                text-shadow: 2px 2px 5px black;
+                color: rgb(47, 8, 76);
+            }
+            .pera-love{
+                font-size: 15px;
+                position: relative;
+                top: -35px;
+                color: white;
+            }
+        }
+        @media only screen and (min-width:720px){
+            .adr{
+                margin-left: -50px;
+
+            }
+        }
+        .main-move{
+            position: relative;
+            top: 40px;
+            margin-left: 40px;
+        }
+        .for-image{
+            margin-left:600px ;
+            margin-top: -380px;
+            width: 100%;
+            overflow: hidden;
+        }
+        .imgfi{
+            object-fit: cover;
+            height: 450px;
+            transition: 1s;
+        }
+        .imgfi:hover{
+            transform: scale(1.1);
+        }
+        .main-back{
+            box-shadow: aqua;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav-world">
+            <img src="BG.png" alt="" class="logo">
+            <ul class="myul">
+                <li class="myli"><a href="Adventureland.html" class="myanchor"><i class="fa-solid fa-house"></i>Home</a></li>
+                <li class="myli"><a href="About.html" class="myanchor"><i class="fa-solid fa-circle-info"></i>About</a></li>
+
+                <li class="myli rides">
+                    <a href="rides.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Rides</a>
+                    <ul class="rides-ul">
+                        <li class="rides-li"><a href="" class="rides-anchor">Water Ridees</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Kids Rides</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Land Rides</a></li>
+                    </ul>
+                </li>    
+
+                <li class="myli faci">
+                    <a href="facilities.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Facilities</a>
+                    <ul class="faci-ul">
+                        <li class="faci-li"><a href="" class="faci-anchor">Food courts and restaurants</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Parking Area</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Shopping Malls</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Photography section</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">First Aid</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Locker Rooms</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli event">
+                    <a href="event.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Events</a>
+                    <ul class="event-ul">
+                        <li class="event-li"><a href="" class="event-anchor">Summer Fest</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">DJ Night</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">Family Carnival</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli"><a href="contact.html" class="myanchor"><i class="fa-solid fa-phone"></i>Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="main-head">
+            <h1 class="contact-us">CONTACT US</h1>
+            <p class="pera-love">We'd love to here from you!</p>
+            
+        </div>
+
+
+        <div class="main-back">
+
+        <div class="main-move">
+        <div class="container">
+
+            <div class="row"> 
+                <div class="col-md-1">
+                    <h1><i class="fa-solid fa-location-dot"></i></h1>
+                </div>
+                <div class="col-md-11 adr">
+                    <h3>ADDRESS</h3> 
+                    <p>Adventure World, Hyderabad, Telangana, India</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-1">
+                    <h1><i class="fa-solid fa-phone"></i></h1>
+                    
+                </div>
+                <div class="col-md-11 adr">
+                    <h3>PHONE</h3>
+                    <p>+91 8639381855</p>
+                </div>
+                
+            </div>
+
+            <div class="row">
+                <div class="col-md-1">
+                    <h1><i class="fa-solid fa-envelope"></i></h1>
+                </div>
+                <div class="col-md-11 adr">
+                    <h3>EMAIL</h3>
+                <p>info@adventureworld.com </p>
+                </div>
+                
+            </div>
+
+            <div class="row">
+                <div class="col-md-1">
+                    <h1><i class="fa-regular fa-clock"></i></h1>
+                </div>
+                <div class="col-md-11 adr">
+                    <h3>OPENING HOURS</h3>
+                <p>9:00 AM – 8:00 PM
+                    (Monday to Sunday)</p>
+                </div>
+                
+            </div>
+            
+            <div class="row">
+                <div class="col-md-1">
+                    <h1><i class="fa-solid fa-headset"></i></h1>
+                </div>
+                <div class="col-md-11 adr">
+                    <h3>CUSTOMER SUPPORT</h3>
+                <p>support@adventureworld.com</p>
+                </div>
+                
+            </div>
+        </div>
+        </div>
+
+        <div class="for-image">
+            <img src="final.png" alt=""  class="imgfi">
+
+        </div>
+
+
+        </div>
+</body>
+</html>

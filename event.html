@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        .nav-world{
+            position: sticky;
+            top: 0px;
+            z-index: 7;
+            padding: 2px;
+            height: 150px;
+        }
+        .logo{
+            height: 150px;
+            width: 230px;
+        }
+        .myli{
+            display: inline;
+            margin-left: 30px;
+            .myanchor{
+                text-decoration: none;
+                color: black;
+                font-size:27px;
+                font-weight: 900;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myul{
+            margin-left: 220px;
+            margin-top: -95px;
+        }
+        /*Rides-setion*/
+        .rides-ul{
+            display: none;
+            position: absolute;
+            z-index: 50;
+            margin-left: 315px;
+        }
+        .rides-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .rides-anchor{
+                text-decoration: none;
+                color: black;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .myanchor:hover , .rides-anchor:hover{
+            color: crimson;
+        }
+        .rides:hover .rides-ul{
+            display: block;
+        }
+        /*Facilities section*/
+        .faci-ul{
+            display: none;
+            position: absolute;
+            z-index: 30;
+            margin-left: 480px;
+        }
+        .faci-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .faci-anchor{
+                text-decoration: none;
+                color: black;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .faci-anchor:hover{
+            color: crimson;
+        }
+        .faci:hover .faci-ul{
+            display: block;
+        }
+        /*Events section*/
+        .event-ul{
+            display: none;
+            position: absolute;
+            z-index: 25;
+            margin-left: 680px;
+        }
+        .event-li{
+            list-style-type: none;
+            padding: 2.8px;
+            .event-anchor{
+                text-decoration: none;
+                color: black;
+                text-shadow: 3px 3px 5px rgb(42, 122, 97);
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+            }
+        }
+        .event-anchor:hover{
+            color: crimson;
+        }
+        .event:hover .event-ul{
+            display: block;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <nav class="nav-world">
+            <img src="BG.png" alt="" class="logo">
+            <ul class="myul">
+                <li class="myli"><a href="Adventureland.html" class="myanchor"><i class="fa-solid fa-house"></i>Home</a></li>
+                <li class="myli"><a href="About.html" class="myanchor"><i class="fa-solid fa-circle-info"></i>About</a></li>
+
+                <li class="myli rides">
+                    <a href="rides.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Rides</a>
+                    <ul class="rides-ul">
+                        <li class="rides-li"><a href="" class="rides-anchor">Water Ridees</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Kids Rides</a></li>
+                        <li class="rides-li"><a href="" class="rides-anchor">Land Rides</a></li>
+                    </ul>
+                </li>    
+
+                <li class="myli faci">
+                    <a href="facilities.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Facilities</a>
+                    <ul class="faci-ul">
+                        <li class="faci-li"><a href="" class="faci-anchor">Food courts and restaurants</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Parking Area</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Shopping Malls</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Photography section</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">First Aid</a></li>
+                        <li class="faci-li"><a href="" class="faci-anchor">Locker Rooms</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli event">
+                    <a href="event.html" class="myanchor"><i class="fa-solid fa-angle-down"></i>Events</a>
+                    <ul class="event-ul">
+                        <li class="event-li"><a href="" class="event-anchor">Summer Fest</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">DJ Night</a></li>
+                        <li class="event-li"><a href="" class="event-anchor">Family Carnival</a></li>
+                    </ul>
+                </li>
+
+                <li class="myli"><a href="contact.html" class="myanchor"><i class="fa-solid fa-phone"></i>Contact us</a></li>
+            </ul>
+        </nav>
+
+
+        <div class="move-down">
+
+            <h1><center>Events</center></h1>
+        
+
+            <img  class="img1" src="summerfest.jpg" height = "300" width = "400">
+            <img  class="img2" src="family.jpg" height = "300" width = "400">
+            <img  class="img3" src="dj.jpg" height = "300" width = "400">
+        <div class="para1">
+    <h2>Summer Fest</h2>
+    <h4>Date: 01 May 2026 - 10 June 2026</h4>
+    <p>Summer Fest 2026 is the ultimate celebration of sunshine, music, food, and fun. Experience exciting live performances, delicious food stalls, thrilling rides, interactive games, and vibrant entertainment for all ages. Join friends and family for a memorable summer filled with laughter, adventure, and unforgettable moments. Discover event schedules, attractions, ticket information, and special offers all in one place.</p>
+    <center><button class="btn">
+        <a href="ticket.html">
+        <b>Book Now</button></b></a></center>
+</div>
+<div class="para2" >
+    <h2>Family Carnival</h2>
+    <h4>Date: 05 Nov 2026 - 15 Nov 2026</h4>
+    <p>Family Carnival 2026 is a fun-filled destination designed for families to enjoy together. From exciting rides and carnival games to live entertainment, delicious treats, and kid-friendly activities, there's something for everyone. Create cherished memories with your loved ones in a safe, vibrant, and joyful environment. Explore attractions, event schedules, and special family packages to make your carnival experience truly unforgettable.</p>
+    <center><button class="btn">
+        <a href="ticket.html">
+        <b>Book Now</button></b></a></center>
+</div>
+<div class="para3">
+    <h2>DJ Night</h2>
+    <h4>Date: 30 Dec 2026 - 05 Jan 2027</h4>
+    <p>DJ Night 2026 brings electrifying beats, dazzling lights, and an unforgettable party atmosphere. Dance to the latest hits mixed by top DJs, enjoy spectacular stage effects, and experience a night packed with energy and excitement. Whether you're a music lover or a party enthusiast, DJ Night is the perfect destination to celebrate, connect, and create lasting memories.</p>
+    <center><button class="btn">
+        <a href="ticket.html">
+        <b>Book Now</button></b></a></center>
+</div>
+        </div>
+        
+
+
+</body>
+</html>
